@@ -4,7 +4,7 @@ Type=Application
 
 Name=StardropForked
 Comment=A mod manager for Stardew Valley forked from Stardrop (without any changes, only for packaging purposes)
-Categories=Utility;
+Categories=Game;GameTool;
 
 Icon=io.github.Adda0.Stardrop
 Exec=Stardrop
