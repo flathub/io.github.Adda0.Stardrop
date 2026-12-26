@@ -44,6 +44,6 @@ bundle: build
 install: bundle
     flatpak install --user --noninteractive --bundle "{{bundle}}"
 
-# Launch the locally installed build, not the Flathub release.
-run:
+# Build and install the current checkout, then launch it instead of the Flathub release.
+run: install
     flatpak run --user --branch="{{branch}}" "{{app_id}}"
